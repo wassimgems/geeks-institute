@@ -12,7 +12,7 @@ const catalogItems = [
     id: 2,
     title: "Game Boy Color",
     category: "Handheld",
-    image: "https://images.unsplash.com/photo-1531525645387-7f14be1bbe82?auto=format&fit=crop&w=600&q=80",
+    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZ4Xm77hDV7TPMbDsvs4ykpe4kNA1o7aVeR0E7kQfb8tnyO894ofwUn88&s=10",
     metric: "118M sold",
     shortDescription: "Iconic handheld system featuring a color screen.",
     fullDetails: "Released by Nintendo in 1998, introducing a full-color display while remaining backwards compatible with original Game Boy titles."
